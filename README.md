@@ -88,7 +88,7 @@ Há **8 anos** desenvolvo software. Hoje trabalho em sistemas de logística adua
 <img src="https://media.giphy.com/media/toPQKsvkZn12WROprz/giphy.gif" width="20"> Completei **0** tarefas hoje;<br>
 <img src="https://media.giphy.com/media/iVytKHg54kvEbSOyJe/giphy.gif" width="20"> Completei **0** tarefas essa semana;<br>
 <img src="https://media.giphy.com/media/fLfIiS0UhOh2ruaX0m/giphy.gif" width="20"> Completei **1051** tarefas no total;<br>
-<img src="https://media.giphy.com/media/pLdVWrcyYuDbA1gzRC/giphy.gif" width="20"> Tenho **50** tarefas pendentes;
+<img src="https://media.giphy.com/media/pLdVWrcyYuDbA1gzRC/giphy.gif" width="20"> Tenho **52** tarefas pendentes;
 
 <!-- TODO-IST:END -->
 
