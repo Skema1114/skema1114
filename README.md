@@ -22,6 +22,10 @@ Há **8 anos** desenvolvo software. Hoje trabalho em sistemas de logística adua
 
 ### 🧰 Stack
 
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=angular,ts,reactivex,java,spring,flutter,react,postgres,mysql,cypress,docker,git,linux&per_line=13" alt="Stack principal" />
+</p>
+
 **Front-end:** Angular · TypeScript · RxJS · NgRx · PrimeNG<br>
 **Back-end:** Java EE / Jakarta EE · Spring Boot · APIs REST<br>
 **Mobile:** Flutter · React Native<br>
