@@ -6,7 +6,9 @@
   <img src="https://media.giphy.com/media/dQfy9FUJVk0qPUcZKs/giphy.gif" width="50" alt="Acenando">
 </p>
 
-<p align="center"><strong>Full-Stack Pleno · Angular + Java · São Borja, RS</strong></p>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=BE91F2&center=true&vCenter=true&width=560&lines=Full-Stack+Pleno+%C2%B7+Angular+%2B+Java;Sistemas+Empresariais+%C2%B7+APIs+REST+%C2%B7+WMS;P%C3%B3s+em+IA+Aplicada+%40+UNIPDS+%C2%B7+S%C3%A3o+Borja%2C+RS" alt="Full-Stack Pleno · Angular + Java · São Borja, RS" />
+</p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/rafaelarandamartins/"><img src="https://api.iconify.design/logos/linkedin-icon.svg" alt="LinkedIn" width="36" height="36"></a>
@@ -125,6 +127,66 @@ Desenvolvo software desde **2017**, com foco em sistemas web empresariais. Tenho
       <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/skema1114/skema1114/output-pacman/pacman-contribution-graph-dark.svg">
       <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/skema1114/skema1114/output-pacman/pacman-contribution-graph.svg">
       <img src="https://raw.githubusercontent.com/skema1114/skema1114/output-pacman/pacman-contribution-graph.svg" alt="Componente do Pac-Man nos commits" width="650">
+    </picture>
+</a>
+
+### 🧱 Breakout
+
+<a href="https://github.com/abozanona/pacman-contribution-graph" target="_blank">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/skema1114/skema1114/output-pacman/breakout-contribution-graph-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/skema1114/skema1114/output-pacman/breakout-contribution-graph.svg">
+      <img src="https://raw.githubusercontent.com/skema1114/skema1114/output-pacman/breakout-contribution-graph.svg" alt="Componente do Breakout nos commits" width="650">
+    </picture>
+</a>
+
+### 🚀 Galaga
+
+<a href="https://github.com/abozanona/pacman-contribution-graph" target="_blank">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/skema1114/skema1114/output-pacman/galaga-contribution-graph-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/skema1114/skema1114/output-pacman/galaga-contribution-graph.svg">
+      <img src="https://raw.githubusercontent.com/skema1114/skema1114/output-pacman/galaga-contribution-graph.svg" alt="Componente do Galaga nos commits" width="650">
+    </picture>
+</a>
+
+### 🟪 Tetris
+
+<a href="https://github.com/abozanona/pacman-contribution-graph" target="_blank">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/skema1114/skema1114/output-pacman/tetris-contribution-graph-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/skema1114/skema1114/output-pacman/tetris-contribution-graph.svg">
+      <img src="https://raw.githubusercontent.com/skema1114/skema1114/output-pacman/tetris-contribution-graph.svg" alt="Componente do Tetris nos commits" width="650">
+    </picture>
+</a>
+
+### 💣 Bomberman
+
+<a href="https://github.com/abozanona/pacman-contribution-graph" target="_blank">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/skema1114/skema1114/output-pacman/bomberman-contribution-graph-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/skema1114/skema1114/output-pacman/bomberman-contribution-graph.svg">
+      <img src="https://raw.githubusercontent.com/skema1114/skema1114/output-pacman/bomberman-contribution-graph.svg" alt="Componente do Bomberman nos commits" width="650">
+    </picture>
+</a>
+
+### 🫧 Puzzle Bobble
+
+<a href="https://github.com/abozanona/pacman-contribution-graph" target="_blank">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/skema1114/skema1114/output-pacman/puzzle-bobble-contribution-graph-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/skema1114/skema1114/output-pacman/puzzle-bobble-contribution-graph.svg">
+      <img src="https://raw.githubusercontent.com/skema1114/skema1114/output-pacman/puzzle-bobble-contribution-graph.svg" alt="Componente do Puzzle Bobble nos commits" width="650">
+    </picture>
+</a>
+
+### 💠 Minesweeper
+
+<a href="https://github.com/abozanona/pacman-contribution-graph" target="_blank">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/skema1114/skema1114/output-pacman/minesweeper-contribution-graph-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/skema1114/skema1114/output-pacman/minesweeper-contribution-graph.svg">
+      <img src="https://raw.githubusercontent.com/skema1114/skema1114/output-pacman/minesweeper-contribution-graph.svg" alt="Componente do Minesweeper nos commits" width="650">
     </picture>
 </a>
 
@@ -252,6 +314,7 @@ HTML                     9 repos             ⣿⣿⣀⣀⣀⣀⣀⣀⣀⣀⣀�
 
 ### 🌐 Me encontre
 - [skillicons](https://skillicons.dev)
+- [DenverCoder1/readme-typing-svg](https://github.com/DenverCoder1/readme-typing-svg)
 
 ### 🏆 Conquistas
 - 💻 **GitHub**

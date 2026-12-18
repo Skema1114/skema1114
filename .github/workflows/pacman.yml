@@ -21,7 +21,7 @@ jobs:
         uses: abozanona/pacman-contribution-graph@main
         with:
           github_user_name: ${{ github.repository_owner }}
-          games: "pacman"
+          games: "pacman,breakout,galaga,tetris,bomberman,puzzle-bobble,minesweeper"
           player_style: "opportunistic"
 
       - name: push pacman SVGs to the output-pacman branch
