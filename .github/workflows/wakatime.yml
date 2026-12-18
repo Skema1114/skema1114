@@ -21,5 +21,4 @@ jobs:
           SHOW_PROFILE_VIEWS: "False"
           SHOW_SHORT_INFO: "False"
           SYMBOL_VERSION: 2
-          RANGE: "all_time"
           

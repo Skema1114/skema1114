@@ -51,7 +51,7 @@ Há **8 anos** desenvolvo software. Hoje trabalho em sistemas de logística adua
   </a>
   <br />
   <a href="https://github.com/Ashutosh00710/github-readme-activity-graph" target="_blank"> 
-    <img src="https://github-readme-activity-graph.vercel.app/graph?username=Skema1114&theme=radical&hide_border=true&hide_title=true&bg_color=141321&line=BE91F2&point=70A4FC" alt="Gráfico das contribuições do GitHub" width="650">
+    <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Skema1114&theme=radical&hide_border=true&hide_title=true&bg_color=141321&line=BE91F2&point=70A4FC" alt="Gráfico das contribuições do GitHub" width="650">
   </a>
 </div>
 
