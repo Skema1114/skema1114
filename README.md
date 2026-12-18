@@ -1,10 +1,6 @@
 <img src="./bannerAjustado.png" alt="Banner do perfil de Rafael Aranda Martins" width="100%">
 
-<h1 align="center">Oi, eu sou o Rafael 👋</h1>
-
-<p align="center">
-  <img src="https://media.giphy.com/media/dQfy9FUJVk0qPUcZKs/giphy.gif" width="50" alt="Acenando">
-</p>
+<h1 align="center">Oi, eu sou o Rafael <img src="https://media.giphy.com/media/dQfy9FUJVk0qPUcZKs/giphy.gif" width="50" alt="Acenando"></h1>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=BE91F2&center=true&vCenter=true&width=560&lines=Full-Stack+Pleno+%C2%B7+Angular+%2B+Java;Sistemas+Empresariais+%C2%B7+APIs+REST+%C2%B7+WMS;P%C3%B3s+em+IA+Aplicada+%40+UNIPDS+%C2%B7+S%C3%A3o+Borja%2C+RS" alt="Full-Stack Pleno · Angular + Java · São Borja, RS" />
