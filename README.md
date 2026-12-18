@@ -2,9 +2,7 @@
 
 <h1 align="center">Oi, eu sou o Rafael 👋</h1>
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=BE91F2&center=true&vCenter=true&width=560&lines=Full-Stack+Pleno+%C2%B7+Angular+%2B+Java;Moderniza%C3%A7%C3%A3o+Aduaneira+%26+APIs+REST;P%C3%B3s+em+IA+Aplicada+%40+UNIPDS+%C2%B7+S%C3%A3o+Borja%2C+RS" alt="Full-Stack Pleno · Angular + Java · São Borja, RS" />
-</p>
+<p align="center"><strong>Full-Stack Pleno · Angular + Java · São Borja, RS</strong></p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/rafaelarandamartins/"><img src="https://api.iconify.design/logos/linkedin-icon.svg" alt="LinkedIn" width="36" height="36"></a>
@@ -24,10 +22,6 @@ Há **8 anos** desenvolvo software. Hoje trabalho em sistemas de logística adua
 
 ### 🧰 Stack
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=angular,ts,reactivex,java,spring,flutter,react,postgres,mysql,cypress,docker,git,linux&per_line=13" alt="Stack principal" />
-</p>
-
 **Front-end:** Angular · TypeScript · RxJS · NgRx · PrimeNG<br>
 **Back-end:** Java EE / Jakarta EE · Spring Boot · APIs REST<br>
 **Mobile:** Flutter · React Native<br>
@@ -35,101 +29,43 @@ Há **8 anos** desenvolvo software. Hoje trabalho em sistemas de logística adua
 
 🎓 Bacharel em **Sistemas de Informação pelo IFFar**. Cursando pós em **Engenharia de Software com ênfase em IA Aplicada na UNIPDS**. Meu TCC recebeu nota máxima e o app **ProdApp** venceu o São Borja.APK de 2017.
 
-### 📌 Projetos em destaque
-
-<table>
-  <tr>
-    <td width="50%" align="center">
-      <a href="https://github.com/Skema1114/rafaelmartins.dev" target="_blank">
-        <img src="https://github-stats-extended.vercel.app/api/pin/?username=Skema1114&repo=rafaelmartins.dev&theme=radical&hide_border=true" alt="rafaelmartins.dev" width="100%">
-      </a>
-    </td>
-    <td width="50%" align="center">
-      <a href="https://github.com/Skema1114/ecommerce-angular-pro" target="_blank">
-        <img src="https://github-stats-extended.vercel.app/api/pin/?username=Skema1114&repo=ecommerce-angular-pro&theme=radical&hide_border=true" alt="ecommerce-angular-pro" width="100%">
-      </a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" align="center">
-      <a href="https://github.com/Skema1114/url-shortener-aws-rocketseat" target="_blank">
-        <img src="https://github-stats-extended.vercel.app/api/pin/?username=Skema1114&repo=url-shortener-aws-rocketseat&theme=radical&hide_border=true" alt="url-shortener-aws-rocketseat" width="100%">
-      </a>
-    </td>
-    <td width="50%" align="center">
-      <a href="https://github.com/Skema1114/g-ai-mer" target="_blank">
-        <img src="https://github-stats-extended.vercel.app/api/pin/?username=Skema1114&repo=g-ai-mer&theme=radical&hide_border=true" alt="g-ai-mer" width="100%">
-      </a>
-    </td>
-  </tr>
-</table>
-
 ## 📊 Estatísticas
 
 ### 🚀 GitHub
 
-<table>
-  <tr>
-    <td width="50%" align="center">
-      <a href="https://github.com/anuraghazra/github-readme-stats" target="_blank">
-        <img src="https://github-stats-extended.vercel.app/api?username=skema1114&count_private=true&show_icons=true&theme=radical&hide_border=true&include_all_commits=true&locale=pt-br&hide_title=true&cache_seconds=86400" alt="Estatísticas gerais do GitHub" width="100%">
-      </a>
-    </td>
-    <td width="50%" align="center">
-      <a href="https://github.com/denvercoder1/github-readme-streak-stats" target="_blank">
-        <img src="https://streak-stats.demolab.com?user=skema1114&theme=radical&hide_border=true" alt="Sequência de contribuições do GitHub" width="100%">
-      </a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" align="center">
-      <a href="https://github.com/vn7n24fzkq/github-profile-summary-cards" target="_blank">
-        <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Skema1114&theme=radical" alt="Detalhes do perfil no GitHub" width="100%">
-      </a>
-    </td>
-    <td width="50%" align="center">
-      <a href="https://github.com/vn7n24fzkq/github-profile-summary-cards" target="_blank">
-        <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Skema1114&theme=radical&utcOffset=-3" alt="Horários mais produtivos no GitHub" width="100%">
-      </a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" align="center">
-      <a href="https://github.com/vn7n24fzkq/github-profile-summary-cards" target="_blank">
-        <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Skema1114&theme=radical" alt="Repositórios por linguagem" width="100%">
-      </a>
-    </td>
-    <td width="50%" align="center">
-      <a href="https://github.com/vn7n24fzkq/github-profile-summary-cards" target="_blank">
-        <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Skema1114&theme=radical" alt="Linguagens com mais commits" width="100%">
-      </a>
-    </td>
-  </tr>
-  <tr>
-    <td colspan="2" align="center">
-      <a href="https://github.com/Ashutosh00710/github-readme-activity-graph" target="_blank">
-        <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Skema1114&theme=radical&hide_border=true&hide_title=true&bg_color=141321&line=BE91F2&point=70A4FC" alt="Gráfico das contribuições do GitHub" width="100%">
-      </a>
-    </td>
-  </tr>
-</table>
+<div>
+  <a href="https://github.com/anuraghazra/github-readme-stats" target="_blank">
+    <img src="https://github-stats-extended.vercel.app/api?username=skema1114&count_private=true&show_icons=true&theme=radical&hide_border=true&include_all_commits=true&locale=pt-br&hide_title=true&cache_seconds=86400" alt="Estatísticas gerais do GitHub" width="650">
+  </a>
+  <br />
+  <a href="https://github.com/denvercoder1/github-readme-streak-stats" target="_blank">
+    <img src="https://streak-stats.demolab.com?user=skema1114&theme=radical&hide_border=true" alt="Estatísticas gerais do GitHub" width="650">
+  </a>
+  <br />
+  <a href="https://github.com/vn7n24fzkq/github-profile-summary-cards" target="_blank"> 
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Skema1114&theme=radical" alt="Gráfico das contribuições do GitHub" width="650">
+  </a>
+  <br />
+  <a href="https://github.com/vn7n24fzkq/github-profile-summary-cards" target="_blank"> 
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Skema1114&theme=radical&utcOffset=-3" alt="Gráfico das contribuições do GitHub por dia" width="650">
+  </a>
+  <br />
+  <a href="https://github.com/Ashutosh00710/github-readme-activity-graph" target="_blank"> 
+    <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Skema1114&theme=radical&hide_border=true&hide_title=true&bg_color=141321&line=BE91F2&point=70A4FC" alt="Gráfico das contribuições do GitHub" width="650">
+  </a>
+</div>
 
 ### ⏳ WakaTime
 
-<table>
-  <tr>
-    <td width="50%" align="center">
-      <a href="https://github.com/anuraghazra/github-readme-stats" target="_blank">
-        <img src="https://github-readme-stats-kappa-beryl-16.vercel.app/api/wakatime?username=Skema1114&theme=radical&hide_border=true&hide_title=true&langs_count=3&cache_seconds=86400" alt="Tempo gasto nas linguagens de programação" width="100%">
-      </a>
-    </td>
-    <td width="50%" align="center">
-      <a href="https://github.com/anuraghazra/github-readme-stats" target="_blank">
-        <img src="https://github-readme-stats-kappa-beryl-16.vercel.app/api/wakatime?username=Skema1114&theme=radical&hide_border=true&hide_title=true&layout=compact&langs_count=12&cache_seconds=86400" alt="Tempo gasto nas linguagens de programação (compacto)" width="100%">
-      </a>
-    </td>
-  </tr>
-</table>
+<div>
+  <a href="https://github.com/anuraghazra/github-readme-stats" target="_blank">
+    <img src="https://github-readme-stats-kappa-beryl-16.vercel.app/api/wakatime?username=Skema1114&theme=radical&hide_border=true&hide_title=true&langs_count=3&cache_seconds=86400" alt="Tempo gasto nas linguagens de programação" width="650">
+  </a>
+  <br />
+  <a href="https://github.com/anuraghazra/github-readme-stats" target="_blank">
+    <img src="https://github-readme-stats-kappa-beryl-16.vercel.app/api/wakatime?username=Skema1114&theme=radical&hide_border=true&hide_title=true&layout=compact&langs_count=12&cache_seconds=86400" alt="Tempo gasto nas linguagens de programação" width="650">
+  </a>
+</div>
 
 <br>
 
@@ -158,33 +94,29 @@ Há **8 anos** desenvolvo software. Hoje trabalho em sistemas de logística adua
 
 <br>
 
-## 🧊 3D & Arcade
+## 🧊 3D
 
 ### 🧾 Commits
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./profile-3d-contrib/profile-night-rainbow.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./profile-3d-contrib/profile-season-animate.svg">
-  <img src="./profile-3d-contrib/profile-night-rainbow.svg" alt="Commits 3D" width="100%">
-</picture>
+![Commits3d](./profile-3d-contrib/profile-night-rainbow.svg)
 
-### 🐍 Snake & 👻 Pac-Man
+### 🐍 Snake
 
 <a href="https://github.com/Platane/snk" target="_blank">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/skema1114/skema1114/output/github-contribution-grid-snake-dark.svg">
       <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/skema1114/skema1114/output/github-contribution-grid-snake.svg">
-      <img src="https://raw.githubusercontent.com/skema1114/skema1114/output/github-contribution-grid-snake.svg" alt="Componente da Snake nos commits" width="100%">
+      <img src="https://raw.githubusercontent.com/skema1114/skema1114/output/github-contribution-grid-snake.svg" alt="Componente da Snake nos commits" width="650">
     </picture>
 </a>
 
-<br>
+### 👻 Pac-Man
 
 <a href="https://github.com/abozanona/pacman-contribution-graph" target="_blank">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/skema1114/skema1114/output-pacman/pacman-contribution-graph-dark.svg">
       <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/skema1114/skema1114/output-pacman/pacman-contribution-graph.svg">
-      <img src="https://raw.githubusercontent.com/skema1114/skema1114/output-pacman/pacman-contribution-graph.svg" alt="Componente do Pac-Man nos commits" width="100%">
+      <img src="https://raw.githubusercontent.com/skema1114/skema1114/output-pacman/pacman-contribution-graph.svg" alt="Componente do Pac-Man nos commits" width="650">
     </picture>
 </a>
 
@@ -297,11 +229,11 @@ HTML                     9 repos             ⣿⣿⣀⣀⣀⣀⣀⣀⣀⣀⣀�
 
 <br>
 
-<p align="center">
+<div>
   <a href="https://github.com/piyushsuthar/github-readme-quotes" target="_blank">
-    <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical" alt="Dev Quote" />
+    <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical&quote=N%C3%A3o%20me%20diga%20que%20o%20c%C3%A9u%20%C3%A9%20o%20limite%2C%20quando%20h%C3%A1%20pegadas%20na%20Lua&author=%20&authorColor=141321" alt="Não me diga que o céu é o limite, quando há pegadas na Lua" width="650">
   </a>
-</p>
+</div>
 
 <br>
 
@@ -310,9 +242,8 @@ HTML                     9 repos             ⣿⣿⣀⣀⣀⣀⣀⣀⣀⣀⣀�
 <details>
   <summary>📚 <strong>Referências dos componentes</strong></summary>
 
-### 🌐 Me encontre & Stack
+### 🌐 Me encontre
 - [skillicons](https://skillicons.dev)
-- [DenverCoder1/readme-typing-svg](https://github.com/DenverCoder1/readme-typing-svg)
 
 ### 🏆 Conquistas
 - 💻 **GitHub**
@@ -332,7 +263,7 @@ HTML                     9 repos             ⣿⣿⣀⣀⣀⣀⣀⣀⣀⣀⣀�
 - [sndrjhlncgr/README-Spotify-Status](https://github.com/sndrjhlncgr/README-Spotify-Status)
   - [novatorem/novatorem](https://github.com/novatorem/novatorem)
 
-### 🧊 3D & Arcade
+### 🧊 3D
 - 🧾 **Commits**
     - [Post LinkedIn](https://www.linkedin.com/posts/isaac-gomes-matos_react-node-typescript-activity-7325493355243622400-wOaQ?utm_source=share&utm_medium=member_desktop&rcm=ACoAACZI1v8BpHNySvnqCFoliajjVXFMubrLn24)
     - [Action Isaac Gomes](https://github.com/isaac545454/isaac545454/blob/main/.github/workflows/profile-3d.yml)
