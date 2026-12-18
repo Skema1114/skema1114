@@ -2,6 +2,10 @@
 
 <h1 align="center">Oi, eu sou o Rafael 👋</h1>
 
+<p align="center">
+  <img src="https://media.giphy.com/media/dQfy9FUJVk0qPUcZKs/giphy.gif" width="50" alt="Acenando">
+</p>
+
 <p align="center"><strong>Full-Stack Pleno · Angular + Java · São Borja, RS</strong></p>
 
 <p align="center">
@@ -12,24 +16,24 @@
   <a href="mailto:rafaelmartins.dev@outlook.com"><img src="https://api.iconify.design/mdi/email.svg?color=%230078D4" alt="Enviar e-mail" width="36" height="36"></a>
 </p>
 
-Há **8 anos** desenvolvo software. Hoje trabalho em sistemas de logística aduaneira, unindo minha experiência em **Angular** ao back-end com **Java**.
+Desenvolvo software desde **2017**, com foco em sistemas web empresariais. Tenho base forte no front-end com **Angular** e atuo como **Full-Stack** unindo Angular ao back-end com **Java**.
 
 ### 🚀 Em poucas linhas
 
-- **Agora:** modernização aduaneira na **DB System**, com Java EE / Jakarta EE, Spring Boot e integração com a API Recintos da Receita Federal.
-- **Antes:** interfaces Angular para logística e gestão documental na fronteira Brasil–Argentina; migração do Angular **14 ao 18** sem parar a operação.
-- **Também fiz:** apps com Flutter e React Native, sistemas para clientes e ferramentas internas integradas a ERP.
+- **Agora:** atuo como **Full-Stack** com **Angular** e **Java (Spring Boot)** em um sistema **WMS** de gestão de estoque. Antes, participei da evolução de um emissor de documentos (migrações Angular, testes E2E com **Playwright** e **OpenReplay**) e contribuí no planejamento e início da API Recintos.
+- **Antes:** trabalhei com sistemas corporativos e apps **Flutter** e **React Native** no **Grupo Scalco**, ferramentas internas integradas a ERP na **Santa Clara Calçados** e projetos na **Missões Júnior**.
+- **IA Aplicada:** curso pós em **Engenharia de Software com ênfase em IA Aplicada (UNIPDS)** e desenvolvo projetos com **LLMs**, **RAG**, **Spring AI** e **pgvector**, usando IA como ferramenta de engenharia, não como muleta.
 
 ### 🧰 Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=angular,ts,reactivex,java,spring,flutter,react,postgres,mysql,cypress,docker,git,linux&per_line=13" alt="Stack principal" />
+  <img src="https://skillicons.dev/icons?i=angular,ts,reactivex,java,spring,flutter,react,postgres,mongodb,sqlite,docker,git,linux&per_line=13" alt="Stack principal" />
 </p>
 
-**Front-end:** Angular · TypeScript · RxJS · NgRx · PrimeNG<br>
-**Back-end:** Java EE / Jakarta EE · Spring Boot · APIs REST<br>
+**Front-end:** Angular · TypeScript · RxJS · NgRx · PrimeNG · Angular Material · SCSS<br>
+**Back-end:** Java (Spring Boot, Java EE / Jakarta EE) · APIs REST · FastAPI<br>
 **Mobile:** Flutter · React Native<br>
-**Dados e testes:** PostgreSQL · Oracle · SQL Server · Cypress
+**Dados e qualidade:** PostgreSQL · Oracle · MongoDB · SQLite · SQL Server · Playwright · Karma/Jasmine
 
 🎓 Bacharel em **Sistemas de Informação pelo IFFar**. Cursando pós em **Engenharia de Software com ênfase em IA Aplicada na UNIPDS**. Meu TCC recebeu nota máxima e o app **ProdApp** venceu o São Borja.APK de 2017.
 
